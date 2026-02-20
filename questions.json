@@ -1,0 +1,162 @@
+{
+  "heading": "G6_Operations With Decimals",
+  "topics": [
+    {
+      "heading": "Operations With Decimals",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A map shows four villages along the same road. The distance from Oakridge to Northfield is 5.60 km.<br> What is the distance from Fairview to Northfield?"],
+    "options": [
+      { "text": "3.85 km" },
+      { "text": "1.75 km" },
+      { "text": "2.40 km" },
+      { "text": "4.95 km" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Multiply the decimals. Fill in the blank.<br> 0.8 × 0.6 = ______.______"],
+    "input": ["",""],
+    "answer": ["0","48"],
+    "isDecimal": true
+  },
+  {
+    "questionNo": 3,
+    "question": ["Multiply the decimals. Fill in the blank.<br> 0.7 × 0.7 = ______.______"],
+    "input": ["",""],
+    "answer": ["0","49"],
+    "isDecimal": true
+  },
+  {
+    "questionNo": 4,
+    "question": ["Multiply the decimals. Fill in the blank. <br>14.3 × 7.2 = ______.______"],
+    "input": ["",""],
+    "answer": ["102","96"],
+    "isDecimal": true
+  },
+  {
+    "questionNo": 5,
+    "question": ["Multiply the decimals. Fill in the blank.<br> 18.4 × 2.5 = ______"],
+    "input": [""],
+    "answer": ["46"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which sign makes the following statement true?<br> 5 × 2.4 ___ 6 × 2.5"],
+    "options": [
+      { "text": ">" },
+      { "text": "<" },
+      { "text": "=" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which sign makes the following statement true?<br> 4 × 1.5 ___ 3 × 2"],
+    "options": [
+      { "text": ">" },
+      { "text": "<" },
+      { "text": "=" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["Divide the following and give the exact answer: 20.0 ÷ 5<br> Quotient = ______"],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["Divide the following and give the exact answer written as a decimal: 9.6 ÷ 8<br> Quotient = ______.______"],
+    "input": ["",""],
+    "answer": ["1","2"],
+    "isDecimal": true
+  },
+  {
+    "questionNo": 10,
+    "question": ["A student multiplies 0.482 × 1.375<br> The student says: \"The product will have 5 decimal places.\"<br> Is the student correct or not?"],
+    "options": [
+      { "text": "Yes, the student is correct" },
+      { "text": "No, the student is not correct" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["A student multiplies 6.208 × 0.74<br> The student says: \"The product will have 5 decimal places.\"<br> Is the student correct or not?"],
+    "options": [
+      { "text": "Yes, the student is correct" },
+      { "text": "No, the student is not correct" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["Use the distributive property to find the product.<br> 5 × 2.4 <br>= 5 × ( ______ + ______.______ ) <br>= (5 × ______) + (5 × ______.______) <br>= ______ + ______ <br>= ______"],
+    "input": ["","","","","","","","",""],
+    "answer": ["2","0","4","2","0","4","10","2","12"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["Use the distributive property to find the product.<br> 7 × 1.6 <br>= 7 × ( ______ + ______.______ ) <br>= (7 × ______) + (7 × ______.______) <br>= ______ + ______.______ <br>= ______.______"],
+    "input": ["","","","","","","","","","",""],
+    "answer": ["1","0","6","1","0","6","7","4","2","11","2"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["A chef used 3.45 kg of rice in the morning and 2.35 kg in the evening.<br> How much rice did the chef use in total?<br>Answer: ______.______ kg"],
+    "input": ["",""],
+    "answer": ["5","8"],
+    "isDecimal": true
+  },
+  {
+    "questionNo": 15,
+    "question": ["A rope is 12.6 meters long. A piece measuring 2.75 meters is cut off.<br> How long is the rope now?<br>Answer: ______.______ meters"],
+    "input": ["",""],
+    "answer": ["9","85"],
+    "isDecimal": true
+  },
+  {
+    "questionNo": 16,
+    "question": ["A milk container holds 15.90 liters of milk.<br> After pouring out 4.68 liters, how much milk remains?<br>Answer: ______.______ liters"],
+    "input": ["",""],
+    "answer": ["11","22"],
+    "isDecimal": true
+  },
+  {
+    "questionNo": 17,
+    "question": ["A roll of wire is 1.5 meters long. The same length is used 12 times.<br> What is the total length used?<br>Answer: ______ meters"],
+    "input": [""],
+    "answer": ["18"],
+    "isDecimal": true
+  },
+  {
+    "questionNo": 18,
+    "question": ["A fuel tank contains 24.6 liters of fuel. After a trip, 9.85 liters are used.<br> What is the amount of fuel left in the tank?<br>Answer: ______.______ liters"],
+    "input": ["",""],
+    "answer": ["14","75"],
+    "isDecimal": true
+  },
+  {
+    "questionNo": 19,
+    "question": ["A notebook has 2.4 meters of string attached. The same notebook is prepared 5 times for a project.<br> What is the total length of string used?<br>Answer: ______ meters"],
+    "input": [""],
+    "answer": ["12"]
+  },
+  {
+    "questionNo": 20,
+    "question": ["A container holds 9.6 liters of juice. The juice is poured equally into 8 cups.<br> How much juice is in each cup?<br>Answer: ______.______ liters"],
+    "input": ["",""],
+    "answer": ["1","2"],
+    "isDecimal": true
+  }
+]
+
+
+    }
+  ]
+}
